@@ -1,0 +1,844 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Ellyia Alam — BS AI at NUST &amp; C++ Systems Professional</title>
+  <meta
+    name="description"
+    content="Portfolio of Ellyia Alam — BS Artificial Intelligence student at NUST and C++ systems professional building high-performance AI, low-latency engines, and intelligent software."
+  />
+
+  <!-- Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500;1,600&family=JetBrains+Mono:wght@400;500;600&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap"
+    rel="stylesheet"
+  />
+
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <!-- Scroll Progress Bar -->
+  <div class="scroll-progress" id="scrollProgress" aria-hidden="true"></div>
+
+  <!-- Subtle Ambient Cursor Glow -->
+  <div class="cursor-glow" id="cursorGlow" aria-hidden="true"></div>
+
+  <!-- Entrance Preloader -->
+  <div class="preloader" id="preloader" aria-hidden="true">
+    <div class="preloader-inner">
+      <div class="monogram-ring">
+        <span class="monogram-text">EA</span>
+      </div>
+      <div class="preloader-bar"><span></span></div>
+      <p class="preloader-caption">ELLYIA ALAM · NUST BS AI &amp; C++</p>
+    </div>
+  </div>
+
+  <!-- Interactive Background Canvas -->
+  <canvas id="neuralCanvas" class="neural-canvas" aria-hidden="true"></canvas>
+
+  <!-- Navigation -->
+  <header class="site-header" id="siteHeader">
+    <nav class="nav-container" aria-label="Primary Navigation">
+      <a href="#hero" class="brand" aria-label="Ellyia Alam Home">
+        <span class="brand-mark">EA</span>
+        <span class="brand-meta">
+          <span class="brand-name">Ellyia Alam</span>
+          <span class="brand-sub">AI · C++ Systems</span>
+        </span>
+      </a>
+
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#about" class="nav-link">About</a></li>
+        <li><a href="#expertise" class="nav-link">Expertise</a></li>
+        <li><a href="#projects" class="nav-link">Projects</a></li>
+        <li><a href="#journey" class="nav-link">Journey</a></li>
+        <li><a href="#contact" class="nav-link">Contact</a></li>
+      </ul>
+
+      <div class="nav-actions">
+        <a href="#contact" class="btn btn-gold btn-sm">
+          <span>Collaborate</span>
+          <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+            <path d="M5 12h14M13 5l7 7-7 7" stroke-linecap="round" stroke-linejoin="round" />
+          </svg>
+        </a>
+
+        <button
+          class="nav-toggle"
+          id="navToggle"
+          type="button"
+          aria-label="Toggle navigation menu"
+          aria-expanded="false"
+          aria-controls="mobileDrawer"
+        >
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+      </div>
+    </nav>
+
+    <!-- Mobile Drawer -->
+    <div class="mobile-drawer" id="mobileDrawer" aria-hidden="true">
+      <a href="#about" class="mobile-link">About</a>
+      <a href="#expertise" class="mobile-link">Expertise</a>
+      <a href="#projects" class="mobile-link">Projects</a>
+      <a href="#journey" class="mobile-link">Journey</a>
+      <a href="#contact" class="mobile-link">Contact</a>
+    </div>
+  </header>
+
+  <main>
+    <!-- Hero Section -->
+    <section class="hero section" id="hero">
+      <div class="container hero-grid">
+        <div class="hero-content">
+          <div class="eyebrow reveal" data-delay="0">
+            <span class="pulse-dot" aria-hidden="true"></span>
+            <span>BS Artificial Intelligence · NUST · C++ Professional</span>
+          </div>
+
+          <h1 class="hero-title reveal" data-delay="100">
+            <span class="title-line">Ellyia</span>
+            <span class="title-line accent-gold">Alam</span>
+          </h1>
+
+          <div class="role-ticker reveal" data-delay="180" aria-live="polite">
+            <span class="ticker-prefix">~/focus $</span>
+            <span class="ticker-value" id="roleTicker">Modern C++ Systems Architect</span>
+            <span class="ticker-cursor" aria-hidden="true">|</span>
+          </div>
+
+          <p class="hero-lead reveal" data-delay="240">
+            Bridging <strong>Artificial Intelligence</strong> at the
+            <em>National University of Sciences &amp; Technology (NUST)</em> with production-grade
+            <strong>Modern C++</strong>. I engineer low-latency inference pipelines, custom tensor
+            runtimes, and mathematically grounded intelligent systems.
+          </p>
+
+          <div class="hero-cta reveal" data-delay="320">
+            <a href="#projects" class="btn btn-gold">
+              <span>Explore Selected Work</span>
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                <path d="M5 12h14M13 5l7 7-7 7" stroke-linecap="round" stroke-linejoin="round" />
+              </svg>
+            </a>
+            <a href="#about" class="btn btn-outline-brown">
+              <span>Academic &amp; C++ Profile</span>
+            </a>
+          </div>
+
+          <div class="hero-metrics reveal" data-delay="400">
+            <div class="metric-card">
+              <span class="metric-value" data-count="20" data-prefix="C++">C++20</span>
+              <span class="metric-label">Systems Mastery</span>
+            </div>
+            <div class="metric-card">
+              <span class="metric-value">NUST</span>
+              <span class="metric-label">BS Artificial Intelligence</span>
+            </div>
+            <div class="metric-card">
+              <span class="metric-value" data-count="12" data-suffix="+">12+</span>
+              <span class="metric-label">AI &amp; Engine Builds</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Right Hero Showcase: Interactive Code & Architecture Card -->
+        <div class="hero-visual reveal" data-delay="220">
+          <div class="code-workbench">
+            <div class="workbench-header">
+              <div class="window-dots" aria-hidden="true">
+                <span class="dot dot-gold"></span>
+                <span class="dot dot-brown"></span>
+                <span class="dot dot-blue"></span>
+              </div>
+              <div class="workbench-tabs" role="tablist" aria-label="Code samples">
+                <button
+                  class="wb-tab active"
+                  role="tab"
+                  aria-selected="true"
+                  data-tab="tensor"
+                  type="button"
+                >
+                  tensor_engine.hpp
+                </button>
+                <button
+                  class="wb-tab"
+                  role="tab"
+                  aria-selected="false"
+                  data-tab="neural"
+                  type="button"
+                >
+                  ai_pipeline.cpp
+                </button>
+                <button
+                  class="wb-tab"
+                  role="tab"
+                  aria-selected="false"
+                  data-tab="karez"
+                  type="button"
+                >
+                  karez_26.cpp
+                </button>
+              </div>
+              <span class="wb-badge">C++20 · GitHub</span>
+            </div>
+
+            <div class="workbench-body">
+              <pre class="code-panel active" id="panel-tensor"><code><span class="cm">// Zero-allocation aligned tensor view · Ellyia Alam</span>
+<span class="kw">template</span> &lt;<span class="kw">typename</span> <span class="ty">T</span>, <span class="ty">std::size_t</span> Rank&gt;
+<span class="kw">requires</span> <span class="ty">std::floating_point</span>&lt;<span class="ty">T</span>&gt;
+<span class="kw">class</span> <span class="ty">TensorView</span> {
+<span class="kw">public</span>:
+  <span class="kw">constexpr</span> <span class="ty">TensorView</span>(<span class="ty">T</span>* <span class="va">ptr</span>, <span class="ty">std::array</span>&lt;<span class="ty">std::size_t</span>, Rank&gt; <span class="va">shape</span>)
+      : <span class="va">data_</span>(<span class="va">ptr</span>), <span class="va">shape_</span>(<span class="va">shape</span>) {}
+
+  [[nodiscard]] <span class="kw">auto</span> <span class="fn">matmul_tiled</span>(<span class="kw">const</span> <span class="ty">TensorView</span>&amp; <span class="va">rhs</span>) <span class="kw">const</span> {
+    <span class="cm">// Cache-resident L1 blocking + AVX2 vectorization</span>
+    <span class="kw">return</span> <span class="ty">linalg::blocked_gemm</span>(<span class="va">data_</span>, <span class="va">rhs.data_</span>, <span class="va">shape_</span>);
+  }
+<span class="kw">private</span>:
+  <span class="kw">alignas</span>(<span class="num">64</span>) <span class="ty">T</span>* <span class="va">data_</span>;
+  <span class="ty">std::array</span>&lt;<span class="ty">std::size_t</span>, Rank&gt; <span class="va">shape_</span>;
+};</code></pre>
+
+              <pre class="code-panel" id="panel-neural"><code><span class="cm">// Deterministic AI inference runtime @ NUST Research</span>
+<span class="kw">auto</span> <span class="fn">run_inference</span>(<span class="ty">ModelGraph</span>&amp; <span class="va">graph</span>, <span class="ty">std::span</span>&lt;<span class="kw">const float</span>&gt; <span class="va">input</span>) {
+  <span class="ty">ArenaAllocator</span> <span class="va">scratch</span>(<span class="num">4_MB</span>);
+  <span class="kw">auto</span> <span class="va">logits</span> = <span class="va">graph</span>.<span class="fn">forward</span>(<span class="va">input</span>, <span class="va">scratch</span>);
+
+  <span class="kw">return</span> <span class="ty">std::ranges::max_element</span>(<span class="va">logits</span>)
+       | <span class="ty">transform_confidence</span>(<span class="num">0.985f</span>);
+}
+
+<span class="cm">// Result: 0.42ms latency · 0 heap allocs per frame</span></code></pre>
+
+              <pre class="code-panel" id="panel-karez"><code><span class="cm">// KAREZ-26 : Water for the Quetta Valley · github.com/ellyiaalam28/KAREEZ</span>
+<span class="kw">void</span> <span class="fn">policyC</span>(<span class="kw">int</span> <span class="va">N</span>, <span class="kw">int</span> <span class="va">mt</span>[], <span class="kw">long long</span> <span class="va">md</span>[], <span class="kw">long long</span> <span class="va">V</span>, <span class="kw">long long</span> <span class="va">a</span>[]) {
+  <span class="cm">// Hospitals receive full demand first; remainder shared proportionally</span>
+  <span class="kw">if</span> (<span class="va">hd</span> &gt; <span class="va">V</span>) { <span class="fn">shareProp</span>(<span class="va">N</span>, <span class="va">md</span>, <span class="va">isH</span>, <span class="va">V</span>, <span class="va">a</span>); <span class="kw">return</span>; }
+  <span class="fn">shareProp</span>(<span class="va">N</span>, <span class="va">md</span>, <span class="va">rest</span>, <span class="va">V</span> - <span class="va">hd</span>, <span class="va">tmp</span>);
+  <span class="kw">for</span> (<span class="kw">int</span> <span class="va">i</span> = <span class="num">0</span>; <span class="va">i</span> &lt; <span class="va">N</span>; <span class="va">i</span>++) <span class="va">a</span>[<span class="va">i</span>] = <span class="va">isH</span>[<span class="va">i</span>] ? <span class="va">md</span>[<span class="va">i</span>] : <span class="va">tmp</span>[<span class="va">i</span>];
+}
+<span class="cm">// 7-part CLI engine · NUST Balochistan Campus (NBC), Quetta</span></code></pre>
+            </div>
+
+            <div class="workbench-footer">
+              <div class="telemetry-pill">
+                <span class="telemetry-dot"></span>
+                <span>O(1) Scratch Arena</span>
+              </div>
+              <div class="telemetry-pill">
+                <span>Deterministic Latency</span>
+              </div>
+              <div class="telemetry-pill gold">
+                <span>BS AI · NUST</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- Floating ornamental badge -->
+          <div class="floating-seal" aria-hidden="true">
+            <span class="seal-top">CRAFTED IN</span>
+            <span class="seal-main">C++ &amp; AI</span>
+          </div>
+        </div>
+      </div>
+
+      <a href="#about" class="scroll-cue" aria-label="Scroll to About section">
+        <span class="scroll-cue-text">Scroll</span>
+        <span class="scroll-cue-line"></span>
+      </a>
+    </section>
+
+    <!-- About Section -->
+    <section class="section about-section" id="about">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-tag">01 · Identity &amp; Philosophy</span>
+          <h2 class="section-title">
+            Where <span class="accent-gold">Mathematical Intelligence</span> Meets
+            <span class="accent-blue-light">Bare-Metal Precision</span>
+          </h2>
+        </div>
+
+        <div class="about-grid">
+          <div class="about-narrative reveal" data-delay="80">
+            <p class="about-lead">
+              I am <strong>Ellyia Alam</strong>, an Artificial Intelligence undergraduate at
+              <strong>NUST (National University of Sciences and Technology)</strong> and a dedicated
+              <strong>C++ systems professional</strong>.
+            </p>
+            <p>
+              Modern AI breakthroughs often live in high-level notebooks, yet real-world intelligence
+              demands deterministic latency, memory discipline, and clean systems architecture. My
+              work lives at that exact intersection: designing neural models grounded in linear
+              algebra and probability, then engineering them in Modern C++ so they run with
+              razor-sharp efficiency.
+            </p>
+            <p>
+              Whether implementing lock-free concurrent pipelines, cache-friendly matrix kernels, or
+              computer vision inference engines, I value clarity, type safety, and measurable
+              performance.
+            </p>
+
+            <div class="about-badges">
+              <span class="pill">NUST · BS Artificial Intelligence</span>
+              <span class="pill">Modern C++17 / 20 / 23</span>
+              <span class="pill">Deep Learning &amp; Inference</span>
+              <span class="pill">Algorithms &amp; Memory Architecture</span>
+            </div>
+          </div>
+
+          <div class="about-pillars">
+            <article class="pillar-card reveal" data-delay="120">
+              <div class="pillar-icon" aria-hidden="true">
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
+                  <path d="M12 2L2 7l10 5 10-5-10-5zM2 17l10 5 10-5M2 12l10 5 10-5" stroke-linecap="round" stroke-linejoin="round" />
+                </svg>
+              </div>
+              <h3>Low-Latency C++ Engineering</h3>
+              <p>
+                RAII ownership, template metaprogramming, custom arena allocators, and SIMD-aware
+                data layouts built for predictable throughput.
+              </p>
+            </article>
+
+            <article class="pillar-card reveal" data-delay="200">
+              <div class="pillar-icon" aria-hidden="true">
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
+                  <circle cx="12" cy="12" r="3" />
+                  <path d="M12 2v4M12 18v4M4.93 4.93l2.83 2.83M16.24 16.24l2.83 2.83M2 12h4M18 12h4M4.93 19.07l2.83-2.83M16.24 7.76l2.83-2.83" stroke-linecap="round" />
+                </svg>
+              </div>
+              <h3>AI &amp; Neural Architecture</h3>
+              <p>
+                Strong foundation from NUST BS AI in machine learning, neural networks, search
+                algorithms, computer vision, and statistical modeling.
+              </p>
+            </article>
+
+            <article class="pillar-card reveal" data-delay="280">
+              <div class="pillar-icon" aria-hidden="true">
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
+                  <rect x="3" y="3" width="18" height="18" rx="3" />
+                  <path d="M8 12h8M12 8v8" stroke-linecap="round" />
+                </svg>
+              </div>
+              <h3>Research-to-Production Bridge</h3>
+              <p>
+                Translating PyTorch prototypes into multithreaded C++ / ONNX Runtime deployments with
+                strict profiling and zero-copy boundaries.
+              </p>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Expertise & Skills Section -->
+    <section class="section expertise-section" id="expertise">
+      <div class="container">
+        <div class="section-header-row reveal">
+          <div>
+            <span class="section-tag">02 · Technical Arsenal</span>
+            <h2 class="section-title">
+              Core <span class="accent-gold">Expertise</span> &amp; Stack
+            </h2>
+          </div>
+
+          <div class="filter-group" role="tablist" aria-label="Filter technical skills">
+            <button class="filter-btn active" data-skill-filter="all" type="button">All</button>
+            <button class="filter-btn" data-skill-filter="cpp" type="button">C++ &amp; Systems</button>
+            <button class="filter-btn" data-skill-filter="ai" type="button">AI &amp; ML</button>
+            <button class="filter-btn" data-skill-filter="tools" type="button">Tooling &amp; Math</button>
+          </div>
+        </div>
+
+        <div class="skills-grid" id="skillsGrid">
+          <!-- C++ & Systems -->
+          <article class="skill-card reveal" data-skill-cat="cpp" data-level="96">
+            <div class="skill-top">
+              <span class="skill-domain">C++ Systems</span>
+              <span class="skill-pct">96%</span>
+            </div>
+            <h3>Modern C++ (17 / 20 / 23)</h3>
+            <p>Concepts, ranges, constexpr evaluation, move semantics, smart pointers, and clean STL design.</p>
+            <div class="skill-bar"><span></span></div>
+          </article>
+
+          <article class="skill-card reveal" data-skill-cat="cpp" data-level="92">
+            <div class="skill-top">
+              <span class="skill-domain">Performance</span>
+              <span class="skill-pct">92%</span>
+            </div>
+            <h3>Memory &amp; Concurrency</h3>
+            <p>Custom allocators, cache locality, std::jthread, atomics, lock-free queues, and profiling.</p>
+            <div class="skill-bar"><span></span></div>
+          </article>
+
+          <article class="skill-card reveal" data-skill-cat="cpp" data-level="90">
+            <div class="skill-top">
+              <span class="skill-domain">Foundations</span>
+              <span class="skill-pct">90%</span>
+            </div>
+            <h3>Data Structures &amp; Algorithms</h3>
+            <p>Graph search, dynamic programming, spatial trees, heuristics, and asymptotic optimization.</p>
+            <div class="skill-bar"><span></span></div>
+          </article>
+
+          <!-- AI & ML -->
+          <article class="skill-card reveal" data-skill-cat="ai" data-level="91">
+            <div class="skill-top">
+              <span class="skill-domain">BS AI · NUST</span>
+              <span class="skill-pct">91%</span>
+            </div>
+            <h3>Deep Learning &amp; Neural Nets</h3>
+            <p>PyTorch, LibTorch, backpropagation engines, CNNs, Transformers, and custom loss optimization.</p>
+            <div class="skill-bar"><span></span></div>
+          </article>
+
+          <article class="skill-card reveal" data-skill-cat="ai" data-level="88">
+            <div class="skill-top">
+              <span class="skill-domain">Inference</span>
+              <span class="skill-pct">88%</span>
+            </div>
+            <h3>Computer Vision &amp; Edge AI</h3>
+            <p>OpenCV (C++), ONNX Runtime, quantization awareness, and real-time frame pipelines.</p>
+            <div class="skill-bar"><span></span></div>
+          </article>
+
+          <article class="skill-card reveal" data-skill-cat="ai" data-level="89">
+            <div class="skill-top">
+              <span class="skill-domain">Python &amp; ML</span>
+              <span class="skill-pct">89%</span>
+            </div>
+            <h3>Scientific Python &amp; pybind11</h3>
+            <p>NumPy, scikit-learn, experiment tracking, and binding high-speed C++ extensions to Python.</p>
+            <div class="skill-bar"><span></span></div>
+          </article>
+
+          <!-- Tooling & Math -->
+          <article class="skill-card reveal" data-skill-cat="tools" data-level="90">
+            <div class="skill-top">
+              <span class="skill-domain">Build &amp; Debug</span>
+              <span class="skill-pct">90%</span>
+            </div>
+            <h3>CMake, Clang / GCC &amp; Sanitizers</h3>
+            <p>Modern CMake targets, Address/ThreadSanitizer, Valgrind, perf, and GoogleTest CI suites.</p>
+            <div class="skill-bar"><span></span></div>
+          </article>
+
+          <article class="skill-card reveal" data-skill-cat="tools" data-level="93">
+            <div class="skill-top">
+              <span class="skill-domain">Mathematical Core</span>
+              <span class="skill-pct">93%</span>
+            </div>
+            <h3>Linear Algebra &amp; Optimization</h3>
+            <p>Matrix decompositions, multivariable calculus, probability theory, and numerical stability.</p>
+            <div class="skill-bar"><span></span></div>
+          </article>
+
+          <article class="skill-card reveal" data-skill-cat="tools" data-level="86">
+            <div class="skill-top">
+              <span class="skill-domain">Environment</span>
+              <span class="skill-pct">86%</span>
+            </div>
+            <h3>Linux, Git &amp; Docker</h3>
+            <p>Reproducible containers, shell automation, clean Git workflows, and cross-platform builds.</p>
+            <div class="skill-bar"><span></span></div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Featured Projects Section -->
+    <section class="section projects-section" id="projects">
+      <div class="container">
+        <div class="section-header-row reveal">
+          <div>
+            <span class="section-tag">03 · Engineering Showcase</span>
+            <h2 class="section-title">
+              Selected <span class="accent-gold">Projects</span>
+            </h2>
+          </div>
+
+          <div class="filter-group" role="tablist" aria-label="Filter projects">
+            <button class="filter-btn active" data-project-filter="all" type="button">All Builds</button>
+            <button class="filter-btn" data-project-filter="cpp" type="button">C++ Systems</button>
+            <button class="filter-btn" data-project-filter="ai" type="button">AI &amp; ML</button>
+            <button class="filter-btn" data-project-filter="hybrid" type="button">Hybrid Inference</button>
+          </div>
+        </div>
+
+        <div class="projects-grid" id="projectsGrid">
+          <!-- Featured GitHub Project: KAREZ-26 -->
+          <article class="project-card project-card-featured tilt-card reveal" data-project-cat="cpp" data-project-id="karez-26">
+            <div class="project-card-glow" aria-hidden="true"></div>
+            <div class="project-head">
+              <span class="project-year">C++ · NUST NBC · GitHub</span>
+              <span class="project-badge">Live Repo</span>
+            </div>
+            <h3 class="project-title">KAREZ-26 · Quetta Water Engine</h3>
+            <p class="project-desc">
+              A 1,400+ line C++ simulation &amp; 15-command CLI control room modeling Quetta Valley
+              mohalla water allocation, emergency tanker planning, 2D valley terrain maps, and
+              reservoir pipe networks.
+            </p>
+            <ul class="project-tags">
+              <li>C++</li>
+              <li>Custom String Parser</li>
+              <li>Graph &amp; Grid Algorithms</li>
+              <li>15-Cmd CLI</li>
+            </ul>
+            <div class="project-footer">
+              <span class="project-stat">ellyiaalam28/KAREEZ</span>
+              <div class="project-actions">
+                <a
+                  class="project-repo-link"
+                  href="https://github.com/ellyiaalam28/KAREEZ"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                >
+                  GitHub ↗
+                </a>
+                <button class="project-inspect-btn" type="button" data-open-modal="karez-26">
+                  Inspect Architecture →
+                </button>
+              </div>
+            </div>
+          </article>
+
+          <!-- Project 1 -->
+          <article class="project-card tilt-card reveal" data-project-cat="cpp hybrid" data-project-id="aegis-tensor">
+            <div class="project-card-glow" aria-hidden="true"></div>
+            <div class="project-head">
+              <span class="project-year">C++20 · Autograd</span>
+              <span class="project-badge">Featured</span>
+            </div>
+            <h3 class="project-title">AegisTensor Engine</h3>
+            <p class="project-desc">
+              A from-scratch C++20 tensor and reverse-mode automatic differentiation library featuring
+              cache-tiled GEMM kernels and zero-copy slice views.
+            </p>
+            <ul class="project-tags">
+              <li>C++20</li>
+              <li>AVX2 / SIMD</li>
+              <li>Autograd</li>
+              <li>CMake</li>
+            </ul>
+            <div class="project-footer">
+              <span class="project-stat">4.8x faster than naive loop GEMM</span>
+              <button class="project-inspect-btn" type="button" data-open-modal="aegis-tensor">
+                Inspect Architecture →
+              </button>
+            </div>
+          </article>
+
+          <!-- Project 2 -->
+          <article class="project-card tilt-card reveal" data-project-cat="ai hybrid" data-project-id="vision-edge">
+            <div class="project-card-glow" aria-hidden="true"></div>
+            <div class="project-head">
+              <span class="project-year">ONNX · OpenCV C++</span>
+              <span class="project-badge">AI Inference</span>
+            </div>
+            <h3 class="project-title">VisionEdge Runtime</h3>
+            <p class="project-desc">
+              Real-time object detection and pose estimation pipeline bridging PyTorch-trained
+              models into a multithreaded C++ inference engine with frame ring-buffers.
+            </p>
+            <ul class="project-tags">
+              <li>PyTorch → ONNX</li>
+              <li>C++17</li>
+              <li>OpenCV</li>
+              <li>Producer-Consumer</li>
+            </ul>
+            <div class="project-footer">
+              <span class="project-stat">&lt; 6ms per frame latency</span>
+              <button class="project-inspect-btn" type="button" data-open-modal="vision-edge">
+                Inspect Architecture →
+              </button>
+            </div>
+          </article>
+
+          <!-- Project 3 -->
+          <article class="project-card tilt-card reveal" data-project-cat="cpp" data-project-id="chronos-pool">
+            <div class="project-card-glow" aria-hidden="true"></div>
+            <div class="project-head">
+              <span class="project-year">Concurrency · Systems</span>
+              <span class="project-badge">Core C++</span>
+            </div>
+            <h3 class="project-title">Chronos Work-Stealing Scheduler</h3>
+            <p class="project-desc">
+              High-throughput C++20 task graph executor utilizing lock-free work-stealing deques and
+              thread-local arena allocators for parallel compute workloads.
+            </p>
+            <ul class="project-tags">
+              <li>Lock-Free Atomics</li>
+              <li>C++20 Coroutines</li>
+              <li>GoogleTest</li>
+              <li>TSan Clean</li>
+            </ul>
+            <div class="project-footer">
+              <span class="project-stat">Zero data races under TSan</span>
+              <button class="project-inspect-btn" type="button" data-open-modal="chronos-pool">
+                Inspect Architecture →
+              </button>
+            </div>
+          </article>
+
+          <!-- Project 4 -->
+          <article class="project-card tilt-card reveal" data-project-cat="ai" data-project-id="nust-ai-suite">
+            <div class="project-card-glow" aria-hidden="true"></div>
+            <div class="project-head">
+              <span class="project-year">NUST · Research Lab</span>
+              <span class="project-badge">AI Research</span>
+            </div>
+            <h3 class="project-title">Neural &amp; Heuristic Search Suite</h3>
+            <p class="project-desc">
+              Modular experimentation suite combining custom Transformer attention visualizations,
+              A* / MCTS search agents in C++, and reproducible PyTorch benchmarks.
+            </p>
+            <ul class="project-tags">
+              <li>Transformers</li>
+              <li>MCTS in C++</li>
+              <li>pybind11</li>
+              <li>NumPy</li>
+            </ul>
+            <div class="project-footer">
+              <span class="project-stat">Hybrid Python + C++ bindings</span>
+              <button class="project-inspect-btn" type="button" data-open-modal="nust-ai-suite">
+                Inspect Architecture →
+              </button>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Journey / Timeline Section -->
+    <section class="section journey-section" id="journey">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-tag">04 · Academic &amp; Engineering Trajectory</span>
+          <h2 class="section-title">
+            The <span class="accent-gold">Journey</span> So Far
+          </h2>
+        </div>
+
+        <div class="timeline">
+          <div class="timeline-line" aria-hidden="true"></div>
+
+          <article class="timeline-item reveal" data-delay="60">
+            <div class="timeline-node" aria-hidden="true"></div>
+            <div class="timeline-card">
+              <div class="timeline-meta">
+                <span class="timeline-period">Present · Undergraduate</span>
+                <span class="timeline-org">NUST — National University of Sciences &amp; Technology</span>
+              </div>
+              <h3>Bachelor of Science in Artificial Intelligence</h3>
+              <p>
+                Pursuing BS AI with focused study across Machine Learning, Deep Neural Networks,
+                Linear Algebra, Probability, Computer Vision, and Intelligent Search Systems.
+              </p>
+            </div>
+          </article>
+
+          <article class="timeline-item reveal" data-delay="140">
+            <div class="timeline-node" aria-hidden="true"></div>
+            <div class="timeline-card">
+              <div class="timeline-meta">
+                <span class="timeline-period">Specialization</span>
+                <span class="timeline-org">C++ Systems &amp; High-Performance Computing</span>
+              </div>
+              <h3>Professional Modern C++ Architecture</h3>
+              <p>
+                Deepened mastery in C++17/20, memory management, cache-conscious algorithms,
+                concurrency primitives, and pybind11 interoperability to power AI workloads at
+                native speed.
+              </p>
+            </div>
+          </article>
+
+          <article class="timeline-item reveal" data-delay="220">
+            <div class="timeline-node" aria-hidden="true"></div>
+            <div class="timeline-card">
+              <div class="timeline-meta">
+                <span class="timeline-period">Applied Engineering</span>
+                <span class="timeline-org">AI Inference &amp; Algorithmic Problem Solving</span>
+              </div>
+              <h3>Bridging Research Models to Native Runtimes</h3>
+              <p>
+                Architecting custom autograd primitives, ONNX/OpenCV vision pipelines, and
+                cleanly tested CMake codebases built for reliability and real-time constraints.
+              </p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Editorial Quote Banner -->
+    <section class="section quote-band">
+      <div class="container">
+        <blockquote class="editorial-quote reveal">
+          <span class="quote-mark" aria-hidden="true">“</span>
+          <p>
+            Intelligence is an algorithmic symphony; C++ is the instrument that lets every
+            instruction resonate without wasted cycles.
+          </p>
+          <footer>
+            <span class="quote-author">— Ellyia Alam</span>
+            <span class="quote-role">BS AI at NUST · C++ Professional</span>
+          </footer>
+        </blockquote>
+      </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section class="section contact-section" id="contact">
+      <div class="container">
+        <div class="contact-grid">
+          <div class="contact-info reveal">
+            <span class="section-tag">05 · Connect</span>
+            <h2 class="section-title">
+              Let’s Build Something <span class="accent-gold">Exceptional</span>
+            </h2>
+            <p class="contact-desc">
+              Open to AI engineering collaborations, C++ systems roles, research projects at NUST
+              and beyond, and challenging technical conversations.
+            </p>
+
+            <div class="contact-cards">
+              <div class="contact-detail-card">
+                <span class="cd-label">University</span>
+                <span class="cd-value">NUST · Islamabad, Pakistan</span>
+              </div>
+              <div class="contact-detail-card">
+                <span class="cd-label">Primary Focus</span>
+                <span class="cd-value">Artificial Intelligence &amp; Modern C++</span>
+              </div>
+              <div class="contact-detail-card interactive-copy">
+                <div>
+                  <span class="cd-label">Direct Email</span>
+                  <span class="cd-value" id="emailValue">ellyia.alam@example.com</span>
+                </div>
+                <button class="copy-btn" id="copyEmailBtn" type="button" aria-label="Copy email address">
+                  Copy
+                </button>
+              </div>
+            </div>
+
+            <div class="social-row">
+              <a href="https://github.com/ellyiaalam28" target="_blank" rel="noopener noreferrer" class="social-pill">
+                GitHub · @ellyiaalam28 ↗
+              </a>
+              <a href="https://github.com/ellyiaalam28/KAREEZ" target="_blank" rel="noopener noreferrer" class="social-pill">
+                KAREEZ Repo ↗
+              </a>
+              <a href="https://linkedin.com/" target="_blank" rel="noopener noreferrer" class="social-pill">
+                LinkedIn ↗
+              </a>
+              <a href="https://kaggle.com/" target="_blank" rel="noopener noreferrer" class="social-pill">
+                Kaggle ↗
+              </a>
+            </div>
+          </div>
+
+          <form class="contact-form reveal" id="contactForm" data-delay="120" novalidate>
+            <div class="form-header">
+              <h3>Send a Direct Message</h3>
+              <span>Typically replies within 24 hours</span>
+            </div>
+
+            <div class="form-field">
+              <label for="senderName">Your Name</label>
+              <input id="senderName" name="name" type="text" placeholder="Dr. Sara / Recruiter / Collaborator" required />
+            </div>
+
+            <div class="form-field">
+              <label for="senderEmail">Email Address</label>
+              <input id="senderEmail" name="email" type="email" placeholder="you@organization.com" required />
+            </div>
+
+            <div class="form-field">
+              <label for="senderTopic">Topic</label>
+              <select id="senderTopic" name="topic">
+                <option value="C++ Systems Role / Project">C++ Systems Role / Project</option>
+                <option value="AI / ML Research Collaboration">AI / ML Research Collaboration</option>
+                <option value="Inference & Performance Consulting">Inference &amp; Performance Consulting</option>
+                <option value="General Inquiry">General Inquiry</option>
+              </select>
+            </div>
+
+            <div class="form-field">
+              <label for="senderMessage">Message</label>
+              <textarea id="senderMessage" name="message" rows="4" placeholder="Tell me about your project, team, or research idea..." required></textarea>
+            </div>
+
+            <button type="submit" class="btn btn-gold btn-full">
+              <span>Transmit Message</span>
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                <path d="M22 2L11 13M22 2l-7 20-4-9-9-4 20-7z" stroke-linecap="round" stroke-linejoin="round" />
+              </svg>
+            </button>
+
+            <p class="form-feedback" id="formFeedback" role="status" aria-live="polite"></p>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div class="footer-brand">
+        <span class="brand-mark sm">EA</span>
+        <span>Ellyia Alam · BS AI (NUST) &amp; C++ Professional</span>
+      </div>
+      <div class="footer-meta">
+        <span>Blue · Brown · Golden Edition</span>
+        <span>&copy; <span id="currentYear"></span> Ellyia Alam</span>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Project Architecture Modal -->
+  <div class="modal-backdrop" id="projectModal" aria-hidden="true" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+    <div class="modal-panel">
+      <button class="modal-close" id="modalClose" type="button" aria-label="Close project details">
+        ✕
+      </button>
+      <span class="modal-tag" id="modalTag">Architecture Deep-Dive</span>
+      <h3 class="modal-title" id="modalTitle">Project Title</h3>
+      <p class="modal-summary" id="modalSummary"></p>
+
+      <div class="modal-columns">
+        <div class="modal-block">
+          <h4>Engineering Highlights</h4>
+          <ul id="modalHighlights"></ul>
+        </div>
+        <div class="modal-block">
+          <h4>Core Stack &amp; Metrics</h4>
+          <div class="modal-tags" id="modalTags"></div>
+          <div class="modal-metric-box" id="modalMetric"></div>
+        </div>
+      </div>
+
+      <pre class="modal-code"><code id="modalCode"></code></pre>
+      <div class="modal-actions" id="modalActions"></div>
+    </div>
+  </div>
+
+  <!-- Toast Notification -->
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <script src="script.js"></script>
+</body>
+</html>
